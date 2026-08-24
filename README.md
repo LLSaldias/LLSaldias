@@ -1,4 +1,4 @@
-# Lucas Saldías
+# Lucas Saldias
 
 Senior software engineer with a fintech background — I've built payments and trading infrastructure at [Naranja X](https://www.naranjax.com/), [ScaleIt](https://jupico.com), and [Ieko](https://ieko.io), where I worked on the DMA brokers trading board and QR-based crypto wallet integration.
 
