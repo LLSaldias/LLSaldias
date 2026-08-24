@@ -1,8 +1,12 @@
-<h1>Hi there, I'm Lucas Saldías <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px"></h1>
+# Lucas Saldías
 
-I'm a **backend/full-stack engineer** with a fintech background — I've built payments and trading infrastructure at [Naranja](https://www.naranja.com/), [ScaleIt](https://jupico.com), and [Ieko](https://ieko.io) (DMA brokers trading board, QR-based crypto wallet integration).
+Senior software engineer with a fintech background — I've built payments and trading infrastructure at [Naranja X](https://www.naranjax.com/), [ScaleIt](https://jupico.com), and [Ieko](https://ieko.io), where I worked on the DMA brokers trading board and QR-based crypto wallet integration.
 
-On the side, I run **[LsStudio](https://lsstudio.com.ar)**, an automation studio building WhatsApp + AI workflows for businesses in Argentina, with **Klend** — a PMS + channel manager for hospitality — as its flagship side project.
+I work pragmatically, with a strong focus on user satisfaction and fault tolerance — I'd rather ship something that survives contact with real users than something theoretically perfect.
+
+I'm the founder of **[Klend](https://klend.com.ar)**, a PMS + channel manager for Argentine hospitality with WhatsApp + AI guest automation as its core workflow, built through **[LsStudio](https://lsstudio.com.ar)**, the automation studio behind it. Klend runs on Next.js, Vercel, Railway, Cloudflare and Postgres — optimized for fast, iterative delivery.
+
+What I'm chasing: working as an architect on the frontline of the industry's hard, fast-moving changes, while running Klend as a small business I can actually handle on the side — built to last.
 
 ## Skill Set :muscle:
 
@@ -42,12 +46,6 @@ On the side, I run **[LsStudio](https://lsstudio.com.ar)**, an automation studio
 
 <br>
 
-## Some of my stats :bar_chart:
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=LLSaldias&show_icons=true&theme=default&hide_border=true&include_all_commits=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LLSaldias&layout=compact&hide_border=true)
-
-<br>
 
 ## Let's Connect :handshake:
 
